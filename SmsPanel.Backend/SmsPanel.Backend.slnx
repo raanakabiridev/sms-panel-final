@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SmsPanel.Api/SmsPanel.Api.csproj" />
+    <Project Path="src/SmsPanel.Application/SmsPanel.Application.csproj" />
+    <Project Path="src/SmsPanel.Domain/SmsPanel.Domain.csproj" />
+    <Project Path="src/SmsPanel.Infrastructure/SmsPanel.Infrastructure.csproj" />
+    <Project Path="src/SmsPanel.Persistence/SmsPanel.Persistence.csproj" />
+    <Project Path="src/SmsPanel.Worker/SmsPanel.Worker.csproj" />
+  </Folder>
+</Solution>
